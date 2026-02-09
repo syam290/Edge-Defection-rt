@@ -1,0 +1,10 @@
+
+streamlit
+tensorflow
+opencv-python
+pillow
+pandas
+numpy
+tf2onnx
+onnx
+# matplotlib # Optional for plotting if needed
